@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "preferred_endpoints": [
+    "https://vizier.idia.ac.za",
+    "https://vizier.cfa.harvard.edu"
+  ],
+  "mirrors": [
+    {
+      "base_url": "https://vizier.idia.ac.za",
+      "eligible": true,
+      "rank": 1
+    },
+    {
+      "base_url": "https://vizier.cfa.harvard.edu",
+      "eligible": true,
+      "rank": 2
+    },
+    {
+      "base_url": "http://vizier.china-vo.org",
+      "eligible": false,
+      "rank": null
+    },
+    {
+      "base_url": "https://vizier.hia.nrc.ca",
+      "eligible": false,
+      "rank": null
+    },
+    {
+      "base_url": "http://vizier.hia.nrc.ca",
+      "eligible": false,
+      "rank": null
+    },
+    {
+      "base_url": "https://vizier.china-vo.org",
+      "eligible": false,
+      "rank": null
+    },
+    {
+      "base_url": "https://vizieridia.saao.ac.za",
+      "eligible": false,
+      "rank": null
+    },
+    {
+      "base_url": "https://vizier.iucaa.in",
+      "eligible": false,
+      "rank": null
+    },
+    {
+      "base_url": "https://vizier.nao.ac.jp",
+      "eligible": false,
+      "rank": null
+    },
+    {
+      "base_url": "http://vizier.nao.ac.jp",
+      "eligible": false,
+      "rank": null
+    },
+    {
+      "base_url": "https://vizier.inasan.ru",
+      "eligible": false,
+      "rank": null
+    },
+    {
+      "base_url": "https://vizier.cds.unistra.fr",
+      "eligible": false,
+      "rank": null
+    },
+    {
+      "base_url": "https://vizier.astro.unistra.fr",
+      "eligible": false,
+      "rank": null
+    },
+    {
+      "base_url": "https://vizier.u-strasbg.fr",
+      "eligible": false,
+      "rank": null
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you would like to cite Roman Workbench, please use this metadata."
+type: software
+title: Roman Workbench
+version: "1.0.0"
+authors:
+  - family-names: Becker
+    given-names: Michael

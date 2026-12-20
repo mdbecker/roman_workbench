@@ -1,0 +1,83 @@
+# Ignore new paths at every depth. List each public file and its parent directories below.
+*
+
+# Project metadata and licensing
+!/.gitignore
+!/README.md
+!/LICENSE
+!/CITATION.cff
+!/CONTRIBUTING.md
+!/pyproject.toml
+!/catalog_mirrors.json
+
+# Application and CLI
+!/roman_workbench/
+!/roman_workbench/__init__.py
+!/roman_workbench/analysis.py
+!/roman_workbench/archive.py
+!/roman_workbench/batching.py
+!/roman_workbench/catalogs.py
+!/roman_workbench/cli.py
+!/roman_workbench/config.py
+!/roman_workbench/core.py
+!/roman_workbench/exclusion.py
+!/roman_workbench/experiments.py
+!/roman_workbench/extraction.py
+!/roman_workbench/live_viewer.py
+!/roman_workbench/taxonomy.py
+
+# Runtime definitions and public target lists
+!/roman_workbench/data/
+!/roman_workbench/data/carina.csv
+!/roman_workbench/data/lmc_press_release.json
+!/roman_workbench/data/lmc_press_targets.csv
+!/roman_workbench/data/object_taxonomy.json
+
+# GUI and embedded model
+!/viewer/
+!/viewer/index.html
+!/viewer/lmc-native.js
+
+# Public examples and frozen acquisition plans
+!/examples/
+!/examples/rest_object_review.py
+!/examples/plans/
+!/examples/plans/hops99-f213.json.gz
+!/examples/plans/carina-plane-pair.json.gz
+!/examples/plans/lmc-reference.json.gz
+
+# Public documentation
+!/docs/
+!/docs/README.md
+!/docs/quick-start.md
+!/docs/publishing.md
+!/docs/recipe-gallery/
+!/docs/recipe-gallery/carina-mho1647-native-t9f.webp
+!/docs/recipe-gallery/carina-mho1647-orion.webp
+!/docs/recipe-gallery/carina-mho1647-wavelength-order.webp
+!/docs/recipe-gallery/n120c-native-t9f.webp
+!/docs/recipe-gallery/n120c-orion.webp
+!/docs/recipe-gallery/n120c-wavelength-order.webp
+!/docs/recipe-gallery/orion-smz29-native-t9f.webp
+!/docs/recipe-gallery/orion-smz29-orion.webp
+!/docs/recipe-gallery/orion-smz29-wavelength-order.webp
+
+# Regression tests
+!/tests/
+!/tests/test_batching.py
+!/tests/test_catalog_mirrors.py
+!/tests/test_core.py
+!/tests/test_discovery_workflow.py
+!/tests/test_exclusion.py
+!/tests/test_extraction_scheduler.py
+!/tests/test_grouped_extraction.py
+!/tests/test_live_viewer.py
+!/tests/test_native_t9.py
+!/tests/test_object_integration_contract.py
+!/tests/test_object_rest.py
+!/tests/test_object_taxonomy.py
+!/tests/test_press_recipe.py
+!/tests/test_release_spec.py
+!/tests/test_uwish2_catalog.py
+!/tests/test_viewer_runtime.py
+!/tests/viewer_runtime_harness.js

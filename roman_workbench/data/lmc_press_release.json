@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "region": "lmc",
+  "program": 1006,
+  "visit_url": "https://roman-docs.stsci.edu/files/278176880/278176892/1/1796739027862/visits_Q.csv",
+  "objects_csv": "lmc_press_targets.csv",
+  "bands": [
+    "F062",
+    "F087",
+    "F106",
+    "F146",
+    "F158",
+    "F184",
+    "F213"
+  ],
+  "size": 2048,
+  "scale": 0.11,
+  "quality": "Dataset Q commissioning at final focus; transient pointing offsets in early reads. Public release fields for development.",
+  "split": "development"
+}

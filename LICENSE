@@ -1,0 +1,213 @@
+Required Notice: Copyright (c) 2026 Michael Becker
+
+Roman Workbench licensing terms
+
+Michael Becker offers Roman Workbench under the PolyForm Noncommercial
+License 1.0.0 reproduced below, subject to the project-specific
+permissions and conditions that follow.
+These terms cover the code, documentation and bundled viewer weights to
+the extent Michael Becker owns or is authorized to license the relevant rights.
+
+Nonprofit organizations and universities
+
+Any organization legally organized as a nonprofit under applicable law may
+use Roman Workbench free of charge for any purpose, including activities
+that generate revenue or profit. Each such purpose is a permitted purpose
+under the license below. University research is free to the university,
+including research funded by industry. A sponsor may use the research
+outputs under the output permission below. The sponsor's own use of the
+software is governed by the terms applicable to that sponsor.
+
+Outputs
+
+For this paragraph, a covered work means the licensed software or a work
+based on it, and "this License" means the complete Roman Workbench license.
+The output from running a covered work is covered by this License only if
+the output, given its content, constitutes a covered work. Anyone may use, modify,
+publish, distribute, license or sell outputs, including images, catalogs
+and annotations, for any purpose, subject to the rights of the output's
+author and other rights holders. This permission applies even when an
+author intended from the outset to sell an output. Any Workbench code,
+documentation or bundled weights copied into an output remain subject to
+their software license. Third-party material retains its own terms.
+
+Commercial operation
+
+Creating and selling self-directed finished works is a permitted purpose,
+including planned or recurring sales. For example, an astrophotographer
+may use Workbench to make a print series and sell prints to customers.
+This permission covers running Workbench to create those works.
+
+Subject to the nonprofit and institutional permissions above and below,
+a person or for-profit business must obtain a separate written license
+before running Workbench to provide paid processing or custom analysis
+for a client. This includes a commission to process a client's observations
+or to produce a result to the client's specifications, even if the only
+deliverable is a finished image. A for-profit business also needs a
+commercial license for internal commercial R&D or a commercial hosted
+Workbench service. Contact mike@beckerfuffle.com for commercial licensing.
+
+Endorsement and modified distributions
+
+The following are conditions of the public software license.
+
+Neither the name of the copyright holder nor the names of its contributors
+may be used to endorse or promote products derived from this software
+without specific prior written permission.
+
+Specific prior written permission is also required to imply that Michael
+Becker, a contributor, or Roman Workbench endorses a service or scientific
+result, or to use the project name to imply endorsement of a product or
+fork. Obtain permission from the person identified, or from Michael Becker
+for the project name. Accurate attribution and citation are permitted.
+
+When distributing the software or a modified version, the following
+conditions apply. In these conditions "You" is the distributor, "Work" is
+the licensed software, "Derivative Works" are works derived from it, and
+"this License" is this complete file, including the project-specific terms.
+
+(a) You must give any other recipients of the Work or Derivative Works a
+    copy of this License; and
+(b) You must cause any modified files to carry prominent notices stating
+    that You changed the files; and
+(c) You must prominently identify a modified distribution as modified.
+    For a binary or another format without accessible source, a prominent
+    accompanying notice identifying the modified components satisfies (b).
+
+Describing changes to calibration, masking or rendering is encouraged.
+Private edits and ordinary outputs such as images and papers require no
+modification notice.
+
+Required Notice: Roman Workbench is distributed under the project-specific terms and base license in the accompanying LICENSE.
+
+# PolyForm Noncommercial License 1.0.0
+
+<https://polyformproject.org/licenses/noncommercial/1.0.0>
+
+## Acceptance
+
+In order to get any license under these terms, you must agree
+to them as both strict obligations and conditions to all
+your licenses.
+
+## Copyright License
+
+The licensor grants you a copyright license for the
+software to do everything you might do with the software
+that would otherwise infringe the licensor's copyright
+in it for any permitted purpose.  However, you may
+only distribute the software according to [Distribution
+License](#distribution-license) and make changes or new works
+based on the software according to [Changes and New Works
+License](#changes-and-new-works-license).
+
+## Distribution License
+
+The licensor grants you an additional copyright license
+to distribute copies of the software.  Your license
+to distribute covers distributing the software with
+changes and new works permitted by [Changes and New Works
+License](#changes-and-new-works-license).
+
+## Notices
+
+You must ensure that anyone who gets a copy of any part of
+the software from you also gets a copy of these terms or the
+URL for them above, as well as copies of any plain-text lines
+beginning with `Required Notice:` that the licensor provided
+with the software.  For example:
+
+> Required Notice: Copyright Yoyodyne, Inc. (http://example.com)
+
+## Changes and New Works License
+
+The licensor grants you an additional copyright license to
+make changes and new works based on the software for any
+permitted purpose.
+
+## Patent License
+
+The licensor grants you a patent license for the software that
+covers patent claims the licensor can license, or becomes able
+to license, that you would infringe by using the software.
+
+## Noncommercial Purposes
+
+Any noncommercial purpose is a permitted purpose.
+
+## Personal Uses
+
+Personal use for research, experiment, and testing for
+the benefit of public knowledge, personal study, private
+entertainment, hobby projects, amateur pursuits, or religious
+observance, without any anticipated commercial application,
+is use for a permitted purpose.
+
+## Noncommercial Organizations
+
+Use by any charitable organization, educational institution,
+public research organization, public safety or health
+organization, environmental protection organization,
+or government institution is use for a permitted purpose
+regardless of the source of funding or obligations resulting
+from the funding.
+
+## Fair Use
+
+You may have "fair use" rights for the software under the
+law. These terms do not limit them.
+
+## No Other Rights
+
+These terms do not allow you to sublicense or transfer any of
+your licenses to anyone else, or prevent the licensor from
+granting licenses to anyone else.  These terms do not imply
+any other licenses.
+
+## Patent Defense
+
+If you make any written claim that the software infringes or
+contributes to infringement of any patent, your patent license
+for the software granted under these terms ends immediately. If
+your company makes such a claim, your patent license ends
+immediately for work on behalf of your company.
+
+## Violations
+
+The first time you are notified in writing that you have
+violated any of these terms, or done anything with the software
+not covered by your licenses, your licenses can nonetheless
+continue if you come into full compliance with these terms,
+and take practical steps to correct past violations, within
+32 days of receiving notice.  Otherwise, all your licenses
+end immediately.
+
+## No Liability
+
+***As far as the law allows, the software comes as is, without
+any warranty or condition, and the licensor will not be liable
+to you for any damages arising out of these terms or the use
+or nature of the software, under any kind of legal claim.***
+
+## Definitions
+
+The **licensor** is the individual or entity offering these
+terms, and the **software** is the software the licensor makes
+available under these terms.
+
+**You** refers to the individual or entity agreeing to these
+terms.
+
+**Your company** is any legal entity, sole proprietorship,
+or other kind of organization that you work for, plus all
+organizations that have control over, are under the control of,
+or are under common control with that organization.  **Control**
+means ownership of substantially all the assets of an entity,
+or the power to direct its management and policies by vote,
+contract, or otherwise.  Control can be direct or indirect.
+
+**Your licenses** are all the licenses granted to you for the
+software under these terms.
+
+**Use** means anything you do with the software requiring one
+of your licenses.

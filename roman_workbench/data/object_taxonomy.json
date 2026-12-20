@@ -1,0 +1,1971 @@
+{
+  "version": 1,
+  "families": [
+    {
+      "id": "outflow",
+      "name": "Protostars, jets and outflows"
+    },
+    {
+      "id": "disk",
+      "name": "Circumstellar disks"
+    },
+    {
+      "id": "ism",
+      "name": "Nebulae and interstellar medium"
+    },
+    {
+      "id": "shell",
+      "name": "Shells, bubbles and evolved stars"
+    },
+    {
+      "id": "remnant",
+      "name": "Stellar remnants"
+    },
+    {
+      "id": "star",
+      "name": "Stars and substellar objects"
+    },
+    {
+      "id": "stellar_group",
+      "name": "Stellar clusters and structures"
+    },
+    {
+      "id": "galaxy",
+      "name": "Galaxies"
+    },
+    {
+      "id": "galactic_structure",
+      "name": "Galactic structures and interactions"
+    },
+    {
+      "id": "agn",
+      "name": "Active galaxies"
+    },
+    {
+      "id": "lens",
+      "name": "Gravitational lenses"
+    },
+    {
+      "id": "galaxy_group",
+      "name": "Galaxy groups and clusters"
+    },
+    {
+      "id": "solar_system",
+      "name": "Solar System objects"
+    },
+    {
+      "id": "transient",
+      "name": "Transient and variable objects"
+    },
+    {
+      "id": "indirect",
+      "name": "Indirect detections"
+    },
+    {
+      "id": "other",
+      "name": "Unknown, comparison and artifact"
+    }
+  ],
+  "classes": [
+    {
+      "id": "unknown",
+      "numeric_id": 1,
+      "name": "Unclassified",
+      "family": "other",
+      "aliases": [],
+      "exportable": false,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "jet",
+      "numeric_id": 2,
+      "name": "Protostellar jet",
+      "family": "outflow",
+      "aliases": [
+        "protostellar jet"
+      ],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "outflow",
+      "numeric_id": 3,
+      "name": "Molecular outflow",
+      "family": "outflow",
+      "aliases": [
+        "molecular outflow"
+      ],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "knot",
+      "numeric_id": 4,
+      "name": "Shock knot",
+      "family": "outflow",
+      "aliases": [
+        "emission knot"
+      ],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "bow_shock",
+      "numeric_id": 5,
+      "name": "Bow shock",
+      "family": "outflow",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "planetary_nebula",
+      "numeric_id": 6,
+      "name": "Planetary nebula",
+      "family": "shell",
+      "aliases": [
+        "PN"
+      ],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "disk",
+      "numeric_id": 7,
+      "name": "Proplyd / disk",
+      "family": "disk",
+      "aliases": [
+        "proplyd / disk"
+      ],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "shell",
+      "numeric_id": 8,
+      "name": "Shell / bubble",
+      "family": "shell",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "diffraction_spike",
+      "numeric_id": 9,
+      "name": "Diffraction spike",
+      "family": "other",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "artifact",
+      "numeric_id": 10,
+      "name": "Detector / processing artifact",
+      "family": "other",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "diffuse",
+      "numeric_id": 11,
+      "name": "Diffuse nebulosity",
+      "family": "ism",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "background_galaxy",
+      "numeric_id": 12,
+      "name": "Background galaxy",
+      "family": "galaxy",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "verified_negative",
+      "numeric_id": 13,
+      "name": "Verified negative",
+      "family": "other",
+      "aliases": [],
+      "exportable": false,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "other",
+      "numeric_id": 14,
+      "name": "Other",
+      "family": "other",
+      "aliases": [],
+      "exportable": false,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "young_stellar_object",
+      "numeric_id": 15,
+      "name": "Young stellar object",
+      "family": "outflow",
+      "aliases": [
+        "YSO"
+      ],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "protostar",
+      "numeric_id": 16,
+      "name": "Protostar",
+      "family": "outflow",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "embedded_core",
+      "numeric_id": 17,
+      "name": "Embedded core",
+      "family": "outflow",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "protostellar_envelope",
+      "numeric_id": 18,
+      "name": "Protostellar envelope",
+      "family": "outflow",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "molecular_jet",
+      "numeric_id": 19,
+      "name": "Molecular jet",
+      "family": "outflow",
+      "aliases": [
+        "MHO",
+        "H2 jet"
+      ],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "atomic_jet",
+      "numeric_id": 20,
+      "name": "Atomic jet",
+      "family": "outflow",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "herbig_haro_object",
+      "numeric_id": 21,
+      "name": "Herbig Haro object",
+      "family": "outflow",
+      "aliases": [
+        "HH object"
+      ],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "bipolar_outflow",
+      "numeric_id": 22,
+      "name": "Bipolar outflow",
+      "family": "outflow",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "multipolar_outflow",
+      "numeric_id": 23,
+      "name": "Multipolar outflow",
+      "family": "outflow",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "outflow_cavity",
+      "numeric_id": 24,
+      "name": "Outflow cavity",
+      "family": "outflow",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "extended_green_object",
+      "numeric_id": 25,
+      "name": "Extended green object",
+      "family": "outflow",
+      "aliases": [
+        "EGO"
+      ],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "terminal_shock",
+      "numeric_id": 26,
+      "name": "Terminal shock",
+      "family": "outflow",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "knot_chain",
+      "numeric_id": 27,
+      "name": "Knot chain",
+      "family": "outflow",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "precessing_jet",
+      "numeric_id": 28,
+      "name": "Precessing jet",
+      "family": "outflow",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "bent_jet",
+      "numeric_id": 29,
+      "name": "Bent jet",
+      "family": "outflow",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "interacting_outflows",
+      "numeric_id": 30,
+      "name": "Interacting outflows",
+      "family": "outflow",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "protoplanetary_disk",
+      "numeric_id": 31,
+      "name": "Protoplanetary disk",
+      "family": "disk",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "proplyd",
+      "numeric_id": 32,
+      "name": "Proplyd",
+      "family": "disk",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "edge_on_disk",
+      "numeric_id": 33,
+      "name": "Edge on disk",
+      "family": "disk",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "circumbinary_disk",
+      "numeric_id": 34,
+      "name": "Circumbinary disk",
+      "family": "disk",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "debris_disk",
+      "numeric_id": 35,
+      "name": "Debris disk",
+      "family": "disk",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "disk_silhouette",
+      "numeric_id": 36,
+      "name": "Disk silhouette",
+      "family": "disk",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "disk_shadow",
+      "numeric_id": 37,
+      "name": "Disk shadow",
+      "family": "disk",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "disk_tail",
+      "numeric_id": 38,
+      "name": "Disk tail",
+      "family": "disk",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "photoevaporative_flow",
+      "numeric_id": 39,
+      "name": "Photoevaporative flow",
+      "family": "disk",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "disk_gap",
+      "numeric_id": 40,
+      "name": "Disk gap",
+      "family": "disk",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "disk_ring",
+      "numeric_id": 41,
+      "name": "Disk ring",
+      "family": "disk",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "disk_spiral",
+      "numeric_id": 42,
+      "name": "Disk spiral",
+      "family": "disk",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "emission_nebula",
+      "numeric_id": 43,
+      "name": "Emission nebula",
+      "family": "ism",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "reflection_nebula",
+      "numeric_id": 44,
+      "name": "Reflection nebula",
+      "family": "ism",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "dark_nebula",
+      "numeric_id": 45,
+      "name": "Dark nebula",
+      "family": "ism",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "h_ii_region",
+      "numeric_id": 46,
+      "name": "H II region",
+      "family": "ism",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "compact_h_ii_region",
+      "numeric_id": 47,
+      "name": "Compact H II region",
+      "family": "ism",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "photodissociation_region",
+      "numeric_id": 48,
+      "name": "Photodissociation region",
+      "family": "ism",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "molecular_cloud",
+      "numeric_id": 49,
+      "name": "Molecular cloud",
+      "family": "ism",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "bok_globule",
+      "numeric_id": 50,
+      "name": "Bok globule",
+      "family": "ism",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "cometary_globule",
+      "numeric_id": 51,
+      "name": "Cometary globule",
+      "family": "ism",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "evaporating_gaseous_globule",
+      "numeric_id": 52,
+      "name": "Evaporating gaseous globule",
+      "family": "ism",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "pillar",
+      "numeric_id": 53,
+      "name": "Pillar",
+      "family": "ism",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "elephant_trunk",
+      "numeric_id": 54,
+      "name": "Elephant trunk",
+      "family": "ism",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "dust_lane",
+      "numeric_id": 55,
+      "name": "Dust lane",
+      "family": "ism",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "filament",
+      "numeric_id": 56,
+      "name": "Filament",
+      "family": "ism",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "bright_rimmed_cloud",
+      "numeric_id": 57,
+      "name": "Bright rimmed cloud",
+      "family": "ism",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "ionization_front",
+      "numeric_id": 58,
+      "name": "Ionization front",
+      "family": "ism",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "interstellar_cavity",
+      "numeric_id": 59,
+      "name": "Interstellar cavity",
+      "family": "ism",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "preplanetary_nebula",
+      "numeric_id": 60,
+      "name": "Preplanetary nebula",
+      "family": "shell",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "bipolar_nebula",
+      "numeric_id": 61,
+      "name": "Bipolar nebula",
+      "family": "shell",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "multipolar_nebula",
+      "numeric_id": 62,
+      "name": "Multipolar nebula",
+      "family": "shell",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "infrared_shell",
+      "numeric_id": 63,
+      "name": "Infrared shell",
+      "family": "shell",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "wind_bubble",
+      "numeric_id": 64,
+      "name": "Wind bubble",
+      "family": "shell",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "runaway_star_bow_shock",
+      "numeric_id": 65,
+      "name": "Runaway star bow shock",
+      "family": "shell",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "wolf_rayet_nebula",
+      "numeric_id": 66,
+      "name": "Wolf Rayet nebula",
+      "family": "shell",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "luminous_blue_variable_nebula",
+      "numeric_id": 67,
+      "name": "Luminous blue variable nebula",
+      "family": "shell",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "agb_envelope",
+      "numeric_id": 68,
+      "name": "AGB envelope",
+      "family": "shell",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "mass_loss_shell",
+      "numeric_id": 69,
+      "name": "Mass loss shell",
+      "family": "shell",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "stellar_ejecta",
+      "numeric_id": 70,
+      "name": "Stellar ejecta",
+      "family": "shell",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "dust_arc",
+      "numeric_id": 71,
+      "name": "Dust arc",
+      "family": "shell",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "concentric_shell",
+      "numeric_id": 72,
+      "name": "Concentric shell",
+      "family": "shell",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "superbubble",
+      "numeric_id": 73,
+      "name": "Superbubble",
+      "family": "shell",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "supernova_remnant",
+      "numeric_id": 74,
+      "name": "Supernova remnant",
+      "family": "remnant",
+      "aliases": [
+        "SNR"
+      ],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "pulsar_wind_nebula",
+      "numeric_id": 75,
+      "name": "Pulsar wind nebula",
+      "family": "remnant",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "supernova_ejecta_knot",
+      "numeric_id": 76,
+      "name": "Supernova ejecta knot",
+      "family": "remnant",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "expanding_ejecta_shell",
+      "numeric_id": 77,
+      "name": "Expanding ejecta shell",
+      "family": "remnant",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "shock_excited_filament",
+      "numeric_id": 78,
+      "name": "Shock excited filament",
+      "family": "remnant",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "nova_remnant",
+      "numeric_id": 79,
+      "name": "Nova remnant",
+      "family": "remnant",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "compact_binary_jet",
+      "numeric_id": 80,
+      "name": "Compact binary jet",
+      "family": "remnant",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "star",
+      "numeric_id": 81,
+      "name": "Star",
+      "family": "star",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "main_sequence_star",
+      "numeric_id": 82,
+      "name": "Main sequence star",
+      "family": "star",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "red_dwarf",
+      "numeric_id": 83,
+      "name": "Red dwarf",
+      "family": "star",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "brown_dwarf",
+      "numeric_id": 84,
+      "name": "Brown dwarf",
+      "family": "star",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "ultra_cool_dwarf",
+      "numeric_id": 85,
+      "name": "Ultra cool dwarf",
+      "family": "star",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "giant_star",
+      "numeric_id": 86,
+      "name": "Giant star",
+      "family": "star",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "supergiant",
+      "numeric_id": 87,
+      "name": "Supergiant",
+      "family": "star",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "white_dwarf",
+      "numeric_id": 88,
+      "name": "White dwarf",
+      "family": "star",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "wolf_rayet_star",
+      "numeric_id": 89,
+      "name": "Wolf Rayet star",
+      "family": "star",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "carbon_star",
+      "numeric_id": 90,
+      "name": "Carbon star",
+      "family": "star",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "agb_star",
+      "numeric_id": 91,
+      "name": "AGB star",
+      "family": "star",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "blue_straggler",
+      "numeric_id": 92,
+      "name": "Blue straggler",
+      "family": "star",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "binary_star",
+      "numeric_id": 93,
+      "name": "Binary star",
+      "family": "star",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "multiple_star",
+      "numeric_id": 94,
+      "name": "Multiple star",
+      "family": "star",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "high_proper_motion_star",
+      "numeric_id": 95,
+      "name": "High proper motion star",
+      "family": "star",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "runaway_star",
+      "numeric_id": 96,
+      "name": "Runaway star",
+      "family": "star",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "open_cluster",
+      "numeric_id": 97,
+      "name": "Open cluster",
+      "family": "stellar_group",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "globular_cluster",
+      "numeric_id": 98,
+      "name": "Globular cluster",
+      "family": "stellar_group",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "embedded_cluster",
+      "numeric_id": 99,
+      "name": "Embedded cluster",
+      "family": "stellar_group",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "young_massive_cluster",
+      "numeric_id": 100,
+      "name": "Young massive cluster",
+      "family": "stellar_group",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "stellar_association",
+      "numeric_id": 101,
+      "name": "Stellar association",
+      "family": "stellar_group",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "nuclear_star_cluster",
+      "numeric_id": 102,
+      "name": "Nuclear star cluster",
+      "family": "stellar_group",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "stellar_stream",
+      "numeric_id": 103,
+      "name": "Stellar stream",
+      "family": "stellar_group",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "stellar_tidal_debris",
+      "numeric_id": 104,
+      "name": "Stellar tidal debris",
+      "family": "stellar_group",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "disrupting_star_cluster",
+      "numeric_id": 105,
+      "name": "Disrupting star cluster",
+      "family": "stellar_group",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "stellar_halo",
+      "numeric_id": 106,
+      "name": "Stellar halo",
+      "family": "stellar_group",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "stellar_overdensity",
+      "numeric_id": 107,
+      "name": "Stellar overdensity",
+      "family": "stellar_group",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "galaxy",
+      "numeric_id": 108,
+      "name": "Galaxy",
+      "family": "galaxy",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "spiral_galaxy",
+      "numeric_id": 109,
+      "name": "Spiral galaxy",
+      "family": "galaxy",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "barred_spiral_galaxy",
+      "numeric_id": 110,
+      "name": "Barred spiral galaxy",
+      "family": "galaxy",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "elliptical_galaxy",
+      "numeric_id": 111,
+      "name": "Elliptical galaxy",
+      "family": "galaxy",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "lenticular_galaxy",
+      "numeric_id": 112,
+      "name": "Lenticular galaxy",
+      "family": "galaxy",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "irregular_galaxy",
+      "numeric_id": 113,
+      "name": "Irregular galaxy",
+      "family": "galaxy",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "dwarf_galaxy",
+      "numeric_id": 114,
+      "name": "Dwarf galaxy",
+      "family": "galaxy",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "ultra_faint_dwarf_galaxy",
+      "numeric_id": 115,
+      "name": "Ultra faint dwarf galaxy",
+      "family": "galaxy",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "ultra_diffuse_galaxy",
+      "numeric_id": 116,
+      "name": "Ultra diffuse galaxy",
+      "family": "galaxy",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "low_surface_brightness_galaxy",
+      "numeric_id": 117,
+      "name": "Low surface brightness galaxy",
+      "family": "galaxy",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "ring_galaxy",
+      "numeric_id": 118,
+      "name": "Ring galaxy",
+      "family": "galaxy",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "polar_ring_galaxy",
+      "numeric_id": 119,
+      "name": "Polar ring galaxy",
+      "family": "galaxy",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "compact_galaxy",
+      "numeric_id": 120,
+      "name": "Compact galaxy",
+      "family": "galaxy",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "starburst_galaxy",
+      "numeric_id": 121,
+      "name": "Starburst galaxy",
+      "family": "galaxy",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "high_redshift_galaxy",
+      "numeric_id": 122,
+      "name": "High redshift galaxy",
+      "family": "galaxy",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "interacting_galaxy",
+      "numeric_id": 123,
+      "name": "Interacting galaxy",
+      "family": "galaxy",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "merging_galaxy",
+      "numeric_id": 124,
+      "name": "Merging galaxy",
+      "family": "galaxy",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "satellite_galaxy",
+      "numeric_id": 125,
+      "name": "Satellite galaxy",
+      "family": "galaxy",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "tidal_tail",
+      "numeric_id": 126,
+      "name": "Tidal tail",
+      "family": "galactic_structure",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "tidal_bridge",
+      "numeric_id": 127,
+      "name": "Tidal bridge",
+      "family": "galactic_structure",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "extragalactic_stellar_stream",
+      "numeric_id": 128,
+      "name": "Extragalactic stellar stream",
+      "family": "galactic_structure",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "galactic_bar",
+      "numeric_id": 129,
+      "name": "Galactic bar",
+      "family": "galactic_structure",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "spiral_arm",
+      "numeric_id": 130,
+      "name": "Spiral arm",
+      "family": "galactic_structure",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "galactic_ring",
+      "numeric_id": 131,
+      "name": "Galactic ring",
+      "family": "galactic_structure",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "galactic_dust_lane",
+      "numeric_id": 132,
+      "name": "Galactic dust lane",
+      "family": "galactic_structure",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "extragalactic_star_forming_region",
+      "numeric_id": 133,
+      "name": "Extragalactic star forming region",
+      "family": "galactic_structure",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "giant_molecular_cloud",
+      "numeric_id": 134,
+      "name": "Giant molecular cloud",
+      "family": "galactic_structure",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "galactic_wind",
+      "numeric_id": 135,
+      "name": "Galactic wind",
+      "family": "galactic_structure",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "galactic_shell",
+      "numeric_id": 136,
+      "name": "Galactic shell",
+      "family": "galactic_structure",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "ram_pressure_stripping",
+      "numeric_id": 137,
+      "name": "Ram pressure stripping",
+      "family": "galactic_structure",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "jellyfish_galaxy",
+      "numeric_id": 138,
+      "name": "Jellyfish galaxy",
+      "family": "galactic_structure",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "star_forming_knot",
+      "numeric_id": 139,
+      "name": "Star forming knot",
+      "family": "galactic_structure",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "galactic_bulge",
+      "numeric_id": 140,
+      "name": "Galactic bulge",
+      "family": "galactic_structure",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "galactic_stellar_halo",
+      "numeric_id": 141,
+      "name": "Galactic stellar halo",
+      "family": "galactic_structure",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "active_galactic_nucleus",
+      "numeric_id": 142,
+      "name": "Active galactic nucleus",
+      "family": "agn",
+      "aliases": [
+        "AGN"
+      ],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "quasar",
+      "numeric_id": 143,
+      "name": "Quasar",
+      "family": "agn",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "seyfert_galaxy",
+      "numeric_id": 144,
+      "name": "Seyfert galaxy",
+      "family": "agn",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "blazar",
+      "numeric_id": 145,
+      "name": "Blazar",
+      "family": "agn",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "radio_loud_galaxy",
+      "numeric_id": 146,
+      "name": "Radio loud galaxy",
+      "family": "agn",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "extragalactic_jet",
+      "numeric_id": 147,
+      "name": "Extragalactic jet",
+      "family": "agn",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "jet_hotspot",
+      "numeric_id": 148,
+      "name": "Jet hotspot",
+      "family": "agn",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "agn_outflow",
+      "numeric_id": 149,
+      "name": "AGN outflow",
+      "family": "agn",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "dual_active_galactic_nucleus",
+      "numeric_id": 150,
+      "name": "Dual active galactic nucleus",
+      "family": "agn",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "nuclear_emission_region",
+      "numeric_id": 151,
+      "name": "Nuclear emission region",
+      "family": "agn",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "strong_gravitational_lens",
+      "numeric_id": 152,
+      "name": "Strong gravitational lens",
+      "family": "lens",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "galaxy_cluster_lens",
+      "numeric_id": 153,
+      "name": "Galaxy cluster lens",
+      "family": "lens",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "einstein_ring",
+      "numeric_id": 154,
+      "name": "Einstein ring",
+      "family": "lens",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "partial_einstein_ring",
+      "numeric_id": 155,
+      "name": "Partial Einstein ring",
+      "family": "lens",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "einstein_cross",
+      "numeric_id": 156,
+      "name": "Einstein cross",
+      "family": "lens",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "gravitational_arc",
+      "numeric_id": 157,
+      "name": "Gravitational arc",
+      "family": "lens",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "arclet",
+      "numeric_id": 158,
+      "name": "Arclet",
+      "family": "lens",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "multiply_imaged_galaxy",
+      "numeric_id": 159,
+      "name": "Multiply imaged galaxy",
+      "family": "lens",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "multiply_imaged_quasar",
+      "numeric_id": 160,
+      "name": "Multiply imaged quasar",
+      "family": "lens",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "lensed_supernova",
+      "numeric_id": 161,
+      "name": "Lensed supernova",
+      "family": "lens",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "galaxy_pair",
+      "numeric_id": 162,
+      "name": "Galaxy pair",
+      "family": "galaxy_group",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "galaxy_group",
+      "numeric_id": 163,
+      "name": "Galaxy group",
+      "family": "galaxy_group",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "compact_galaxy_group",
+      "numeric_id": 164,
+      "name": "Compact galaxy group",
+      "family": "galaxy_group",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "galaxy_cluster",
+      "numeric_id": 165,
+      "name": "Galaxy cluster",
+      "family": "galaxy_group",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "protocluster",
+      "numeric_id": 166,
+      "name": "Protocluster",
+      "family": "galaxy_group",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "brightest_cluster_galaxy",
+      "numeric_id": 167,
+      "name": "Brightest cluster galaxy",
+      "family": "galaxy_group",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "intracluster_light",
+      "numeric_id": 168,
+      "name": "Intracluster light",
+      "family": "galaxy_group",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "intracluster_stellar_stream",
+      "numeric_id": 169,
+      "name": "Intracluster stellar stream",
+      "family": "galaxy_group",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "interacting_cluster_component",
+      "numeric_id": 170,
+      "name": "Interacting cluster component",
+      "family": "galaxy_group",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "asteroid",
+      "numeric_id": 171,
+      "name": "Asteroid",
+      "family": "solar_system",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "comet",
+      "numeric_id": 172,
+      "name": "Comet",
+      "family": "solar_system",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "active_asteroid",
+      "numeric_id": 173,
+      "name": "Active asteroid",
+      "family": "solar_system",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "centaur",
+      "numeric_id": 174,
+      "name": "Centaur",
+      "family": "solar_system",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "trans_neptunian_object",
+      "numeric_id": 175,
+      "name": "Trans Neptunian object",
+      "family": "solar_system",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "kuiper_belt_object",
+      "numeric_id": 176,
+      "name": "Kuiper belt object",
+      "family": "solar_system",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "dwarf_planet",
+      "numeric_id": 177,
+      "name": "Dwarf planet",
+      "family": "solar_system",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "coma",
+      "numeric_id": 178,
+      "name": "Coma",
+      "family": "solar_system",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "comet_tail",
+      "numeric_id": 179,
+      "name": "Comet tail",
+      "family": "solar_system",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "dust_trail",
+      "numeric_id": 180,
+      "name": "Dust trail",
+      "family": "solar_system",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "supernova",
+      "numeric_id": 181,
+      "name": "Supernova",
+      "family": "transient",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "nova",
+      "numeric_id": 182,
+      "name": "Nova",
+      "family": "transient",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "recurrent_nova",
+      "numeric_id": 183,
+      "name": "Recurrent nova",
+      "family": "transient",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "kilonova",
+      "numeric_id": 184,
+      "name": "Kilonova",
+      "family": "transient",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "tidal_disruption_event",
+      "numeric_id": 185,
+      "name": "Tidal disruption event",
+      "family": "transient",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "stellar_flare",
+      "numeric_id": 186,
+      "name": "Stellar flare",
+      "family": "transient",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "light_echo",
+      "numeric_id": 187,
+      "name": "Light echo",
+      "family": "transient",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "eruptive_young_stellar_object",
+      "numeric_id": 188,
+      "name": "Eruptive young stellar object",
+      "family": "transient",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "fu_orionis_outburst",
+      "numeric_id": 189,
+      "name": "FU Orionis outburst",
+      "family": "transient",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "ex_lupi_outburst",
+      "numeric_id": 190,
+      "name": "EX Lupi outburst",
+      "family": "transient",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "pulsating_variable_star",
+      "numeric_id": 191,
+      "name": "Pulsating variable star",
+      "family": "transient",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "eclipsing_binary",
+      "numeric_id": 192,
+      "name": "Eclipsing binary",
+      "family": "transient",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "variable_active_galactic_nucleus",
+      "numeric_id": 193,
+      "name": "Variable active galactic nucleus",
+      "family": "transient",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "gamma_ray_burst_afterglow",
+      "numeric_id": 194,
+      "name": "Gamma ray burst afterglow",
+      "family": "transient",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "exoplanet",
+      "numeric_id": 195,
+      "name": "Exoplanet",
+      "family": "indirect",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "free_floating_planet",
+      "numeric_id": 196,
+      "name": "Free floating planet",
+      "family": "indirect",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "stellar_mass_black_hole",
+      "numeric_id": 197,
+      "name": "Stellar mass black hole",
+      "family": "indirect",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "neutron_star",
+      "numeric_id": 198,
+      "name": "Neutron star",
+      "family": "indirect",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "pulsar",
+      "numeric_id": 199,
+      "name": "Pulsar",
+      "family": "indirect",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "magnetar",
+      "numeric_id": 200,
+      "name": "Magnetar",
+      "family": "indirect",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "accreting_compact_binary",
+      "numeric_id": 201,
+      "name": "Accreting compact binary",
+      "family": "indirect",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "cataclysmic_variable",
+      "numeric_id": 202,
+      "name": "Cataclysmic variable",
+      "family": "indirect",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "microlensing_event",
+      "numeric_id": 203,
+      "name": "Microlensing event",
+      "family": "indirect",
+      "aliases": [],
+      "exportable": true,
+      "requires_external_evidence": true
+    },
+    {
+      "id": "unknown_astronomical_object",
+      "numeric_id": 204,
+      "name": "Unknown astronomical object",
+      "family": "other",
+      "aliases": [],
+      "exportable": false,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "unclassified_extended_emission",
+      "numeric_id": 205,
+      "name": "Unclassified extended emission",
+      "family": "other",
+      "aliases": [],
+      "exportable": false,
+      "requires_external_evidence": false
+    },
+    {
+      "id": "unusual_morphology",
+      "numeric_id": 206,
+      "name": "Unusual morphology",
+      "family": "other",
+      "aliases": [],
+      "exportable": false,
+      "requires_external_evidence": false
+    }
+  ],
+  "presets": {
+    "outflow": [
+      "jet",
+      "bow_shock",
+      "knot",
+      "protostar",
+      "outflow_cavity",
+      "filament",
+      "galaxy",
+      "star",
+      "artifact",
+      "unknown"
+    ],
+    "nebula": [
+      "planetary_nebula",
+      "shell",
+      "infrared_shell",
+      "diffuse",
+      "star",
+      "artifact",
+      "unknown"
+    ]
+  }
+}

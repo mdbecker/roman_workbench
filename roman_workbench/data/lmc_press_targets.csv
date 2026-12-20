@@ -1,0 +1,6 @@
+id,ra_deg,dec_deg,label,source,coordinate_role,secondary_source
+NGC 1916,79.65779167,-69.40636111,cluster,https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=NGC+1916,SIMBAD ICRS position,
+LHA 120-N 119,79.66333333,-69.22277778,nebula,https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=LHA+120-N+119,SIMBAD ICRS position,
+LHA 120-N 127A,80.39633333,-69.67244444,nebula,https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=LHA+120-N+127A,SIMBAD ICRS position,
+LHA 120-N 120C,79.84166667,-69.65500000,nebula,https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=LHA+120-N+120C,SIMBAD ICRS position,
+ESO 56-104 + LEDA 3696977,80.05184928,-69.84212378,background_galaxy,https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=ESO+56-104,Spherical midpoint of the two SIMBAD ICRS positions,https://simbad.cfa.harvard.edu/simbad/sim-id?Ident=LEDA+3696977
