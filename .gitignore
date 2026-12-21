@@ -50,17 +50,22 @@
 !/docs/
 !/docs/README.md
 !/docs/quick-start.md
-!/docs/publishing.md
+!/docs/acquisition.md
+!/docs/viewer.md
+!/docs/annotations-and-exports.md
+!/docs/rest-api.md
+!/docs/scientific-methods.md
+!/docs/troubleshooting.md
 !/docs/recipe-gallery/
-!/docs/recipe-gallery/carina-mho1647-native-t9f.webp
-!/docs/recipe-gallery/carina-mho1647-orion.webp
-!/docs/recipe-gallery/carina-mho1647-wavelength-order.webp
-!/docs/recipe-gallery/n120c-native-t9f.webp
-!/docs/recipe-gallery/n120c-orion.webp
-!/docs/recipe-gallery/n120c-wavelength-order.webp
-!/docs/recipe-gallery/orion-smz29-native-t9f.webp
-!/docs/recipe-gallery/orion-smz29-orion.webp
-!/docs/recipe-gallery/orion-smz29-wavelength-order.webp
+!/docs/recipe-gallery/carina-lmc.webp
+!/docs/recipe-gallery/carina-orion.webp
+!/docs/recipe-gallery/carina-wavelength-order.webp
+!/docs/recipe-gallery/large-magellanic-cloud-lmc.webp
+!/docs/recipe-gallery/large-magellanic-cloud-orion.webp
+!/docs/recipe-gallery/large-magellanic-cloud-wavelength-order.webp
+!/docs/recipe-gallery/orion-lmc.webp
+!/docs/recipe-gallery/orion-orion.webp
+!/docs/recipe-gallery/orion-wavelength-order.webp
 
 # Regression tests
 !/tests/
